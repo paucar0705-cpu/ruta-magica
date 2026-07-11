@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 600" role="img" aria-labelledby="title">
+  <title id="title">Convento de San Antonio de Padua</title>
+  <rect width="900" height="600" fill="#8bd2dc"/>
+  <circle cx="770" cy="90" r="50" fill="#ffe486"/>
+  <rect y="475" width="900" height="125" fill="#9bbd77"/>
+  <path d="M120 245h660v250H120Z" fill="#efbb36"/>
+  <path d="M300 170h300v325H300Z" fill="#f4c449"/>
+  <path d="m275 185 175-120 175 120Z" fill="#f8d66d"/>
+  <circle cx="450" cy="170" r="28" fill="#315f68"/>
+  <path d="M400 495V325a50 50 0 0 1 100 0v170Z" fill="#3a6971"/>
+  <g fill="#3a6971"><path d="M165 495V340a35 35 0 0 1 70 0v155Z"/><path d="M665 495V340a35 35 0 0 1 70 0v155Z"/></g>
+  <g fill="#fff1b9"><rect x="265" y="275" width="60" height="90" rx="30"/><rect x="575" y="275" width="60" height="90" rx="30"/></g>
+</svg>

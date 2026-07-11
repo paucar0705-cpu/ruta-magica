@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 600" role="img" aria-labelledby="title desc">
+  <title id="title">Ilustración de Izamal</title>
+  <desc id="desc">Calles amarillas, un convento y vegetación tropical de Izamal.</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#72c9d4"/><stop offset="1" stop-color="#e6f5e9"/></linearGradient>
+    <linearGradient id="road" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#dfc7a8"/><stop offset="1" stop-color="#a7886c"/></linearGradient>
+  </defs>
+  <rect width="900" height="600" fill="url(#sky)"/>
+  <circle cx="735" cy="104" r="55" fill="#ffe679" opacity=".9"/>
+  <path d="M0 480 395 310l505 175v115H0Z" fill="url(#road)"/>
+  <path d="M0 190h355v300H0Z" fill="#edb52f"/>
+  <path d="M25 215h305v275H25Z" fill="#f3c448"/>
+  <g fill="#215a68"><rect x="62" y="295" width="70" height="145" rx="4"/><rect x="225" y="282" width="70" height="158" rx="4"/></g>
+  <g fill="#ffe58e"><rect x="77" y="318" width="40" height="25"/><rect x="240" y="306" width="40" height="25"/></g>
+  <path d="M560 180h250v295H560Z" fill="#e7aa25"/>
+  <path d="M535 205h300v270H535Z" fill="#f2c24a"/>
+  <path d="M648 95h75v380h-75Z" fill="#f4ca59"/>
+  <path d="m633 105 53-52 53 52Z" fill="#f7d973"/>
+  <circle cx="686" cy="125" r="12" fill="#336472"/>
+  <path d="M0 465c80-75 170-75 250 0v55H0Zm735 0c40-86 106-86 165 0v58H735Z" fill="#287c61"/>
+  <g fill="#205a49"><circle cx="65" cy="402" r="55"/><circle cx="840" cy="409" r="62"/></g>
+</svg>

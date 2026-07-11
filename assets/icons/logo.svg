@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+  <title id="title">Logo de Ruta Mágica</title>
+  <circle cx="64" cy="64" r="55" fill="#34b7aa"/>
+  <path d="M64 20 102 89H26Z" fill="#f6c74a"/>
+  <path d="m64 39 17 50H47Z" fill="#fff6df"/>
+  <circle cx="64" cy="23" r="8" fill="#ef775f"/>
+  <circle cx="97" cy="33" r="8" fill="#f6c74a"/>
+</svg>
